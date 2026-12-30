@@ -22,7 +22,7 @@
 ## What I'm working on
 
 - **Founding Engineer at [Bora na Tech](https://boranatech.com.br)** (since May 2026): an AI career platform for people getting into tech and growing in it, live in Brazil. I own all of engineering: React 19 and TypeScript front end, Express API, Supabase (Postgres and auth), AI features on Claude and OpenAI, subscription billing, and deploys on Vercel and Railway. **[See the product tour and architecture](https://github.com/murilobarbosaa/BoraNaTech-Showcase)**.
-- **[Connecta+](https://app.connectaplus.com.br)** (sole engineer): I built the entire codebase, from front end and back end to database, deployment and AI features (Next.js, TypeScript).
+- **Co-founder, engineering and technology at [Connecta+](https://www.connectaplus.com.br)** (coming soon): a B2B platform that helps Brazilian companies train their teams with courses from partner universities. I own the engineering end to end, from the database to the deploy (Next.js, TypeScript, PostgreSQL). **[See the showcase](https://github.com/murilobarbosaa/Connectamais-Showcase)**.
 
 ## Before that
 
