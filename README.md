@@ -21,13 +21,13 @@
 
 ## What I'm working on
 
-- **AI Engineer at SinergyRH** (remote, since Mar 2026): lead developer of **Syni**, a conversational AI agent for HR and payroll that runs in production.
-- **CTO & Co-founder at [Bora na Tech](https://boranatech.com.br)** (since May 2026): a Brazilian career platform for people getting into tech. I own all of engineering: React 19 and TypeScript front end, Express API, Supabase (Postgres and auth), subscription billing, and deploys on Vercel and Railway.
+- **Founding Engineer at [Bora na Tech](https://boranatech.com.br)** (since May 2026): an AI career platform for people getting into tech and growing in it, live in Brazil. I own all of engineering: React 19 and TypeScript front end, Express API, Supabase (Postgres and auth), AI features on Claude and OpenAI, subscription billing, and deploys on Vercel and Railway. **[See the product tour and architecture](https://github.com/murilobarbosaa/BoraNaTech-Showcase)**.
 - **[Connecta+](https://app.connectaplus.com.br)** (sole engineer): I built the entire codebase, from front end and back end to database, deployment and AI features (Next.js, TypeScript).
 
 ## Before that
 
-- **AI Consultant at Chatvolt** (Mar 2025 to Jun 2026): designed and shipped 20+ AI agents for 15+ companies.
+- **AI Engineer at SinergyRH** (remote, Mar 2026 to Oct 2026): lead developer of **Syni**, a conversational AI agent for HR and payroll that went to production.
+- **AI Consultant at Chatvolt** (Mar 2025 to Jun 2026): designed and shipped 40+ AI agents for 20+ companies.
 
 ## Tech stack
 
@@ -42,7 +42,7 @@
 
 ## Education & credentials
 
-- B.Sc. in Computer Science, UniCEUB (expected Dec 2026)
+- B.Sc. in Computer Science, UniCEUB (final semester)
 - CS50, Harvard University
 - AWS Academy Graduate: Cloud Foundations
 
